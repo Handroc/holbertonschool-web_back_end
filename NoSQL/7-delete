@@ -1,2 +1,0 @@
-// script to delete documents in MongoDB
-db.school.deleteMany({ name: "Holberton school" })
