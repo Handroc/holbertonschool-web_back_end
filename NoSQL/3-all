@@ -1,0 +1,2 @@
+// Print every school document.
+db.school.find().forEach(printjsononeline);
