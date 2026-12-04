@@ -1,0 +1,2 @@
+// Insert a school into the selected database.
+db.school.insert({name: "Holberton school"});
